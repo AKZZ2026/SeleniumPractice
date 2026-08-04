@@ -19,6 +19,7 @@ WebDriver driver = new ChromeDriver();
 
 driver.get("https://www.flipkart.com");
 driver.manage().window().maximize();
+driver.manage().window().minimize();
 driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
 WebElement closeicon = driver.findElement(By.xpath("//span[text()='✕']"));	
